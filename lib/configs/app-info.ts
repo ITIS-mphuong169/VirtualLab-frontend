@@ -12,7 +12,7 @@ export interface IAppInfo {
 }
 
 export const APP_INFO: IAppInfo = {
-  name: "basecn",
+  name: "WeSync",
   description:
     "Essential components and features builts with shadcn/ui for kickstarting your Next.js projects.",
   publicUrl: "https://basecn.vercel.app",
