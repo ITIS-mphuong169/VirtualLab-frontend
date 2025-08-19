@@ -22,7 +22,7 @@ export function Hero() {
 								variant="secondary"
 							>
 								<GeminiIcon className="size-4 text-primary" />
-								ViLAB - Nền tảng học tập STEM
+								ViLAB - Nền tảng mô phỏng thí nghiệm thực hành STEM
 							</Badge>
 						</div>
 						<p className="bg-clip-text bg-gradient-to-r from-foreground via-foreground/90 to-foreground/70 mb-4 font-bold text-transparent text-4xl md:text-5xl lg:text-6xl tracking-tight">
